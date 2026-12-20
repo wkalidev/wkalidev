@@ -1,0 +1,370 @@
+{
+  "celo:0x4ebef67f7a20485ccc9e66ee58fcc99f23e93de1": {
+    "txs": 9,
+    "wallets": [
+      "0xdeacde6ec27fd0cd972c1232c4f0d4171dda2357"
+    ],
+    "updated": "2026-12-20",
+    "source": "blockscout"
+  },
+  "celo:0x597f121c014b99a15c7c4e08928f0fe1ec3adc2e": {
+    "txs": 6,
+    "wallets": [
+      "0x4497a5fbbc34dd4d20c8360972ba0050454e19f7",
+      "0x995ac10d5b6778b90ef060b7ab585d854c1ed914",
+      "0xdcace5df2d30673ca668e72c5075b131f3e40834",
+      "0xdeacde6ec27fd0cd972c1232c4f0d4171dda2357",
+      "0xe40178da1e27360e3ff4470cf3b29cd52a6f6422"
+    ],
+    "updated": "2026-12-20",
+    "source": "blockscout"
+  },
+  "celo:0xffe22d3d1b63866ac9da8ac92fdb9ceddeadb0bb": {
+    "txs": 813,
+    "wallets": [
+      "0x03e2ed5b5172a9e0a8cf5ba0252aa0508e27c9dc",
+      "0x0a2dc3204e8f3b6b2a72bb97303ae8c879e287bc",
+      "0x1516bdd177fb79fa4133620d6728c01000de53f9",
+      "0x19498d74b038d142eee178bba815d82fa43c5018",
+      "0x213e8e112e4edffe08c548fef05f8c31831976b5",
+      "0x24bd865053b0dd89bf772833d51c5832eb0df6fc",
+      "0x28e57c69d81581c2dad482215f563ef7ed18ee3b",
+      "0x39b3d022d5e3c2af5b590a50043d6a16fa298271",
+      "0x3ac95343494979d0c92195d387d278dcb3d6d595",
+      "0x3db2d6592c4d7a3d53b58ae9821cbabba490475d",
+      "0x432c8c8aa0611456a4255060848a4bb327f47c3c",
+      "0x43e9e08bdf25fd42ada8c40b348f1ebcd7a7b1dd",
+      "0x4497a5fbbc34dd4d20c8360972ba0050454e19f7",
+      "0x4547ed24f8891365546570e3f000da65048a53d1",
+      "0x46857931a6cf5bf1fa4a153d539a954ecd134327",
+      "0x47825de02131f9d1b11718fd040a6fa4b28c5fec",
+      "0x4cb6871e62845f82b0d42f9cfbdcf7dd8a8b8602",
+      "0x5118e464a4944f53a4a3516c4c074ca9c24dcd51",
+      "0x587b3412a5a4332a408d5761e72fd51fb873e6cd",
+      "0x6c7a0824ded9921c74a0959e6ac1e36ab92cf008",
+      "0x6c98ab949be4cde57db7a5286f27959df1ed3937",
+      "0x756fa2e9537c9e63d738614ddcc0771d37a01d9b",
+      "0x81a31833874d3855c2712e3e8fc82700cbab9d2e",
+      "0x97ce1aaecd6e434c71b540dd089eecf735cb2fe0",
+      "0x99535732093cfd6012bcdef9f9041da8e8dd5567",
+      "0x995ac10d5b6778b90ef060b7ab585d854c1ed914",
+      "0x9c0ec73e5a4542e8ae021156b6cedf7d01df70c2",
+      "0x9c19ad6c58e243347664480a5598483d97f88b8d",
+      "0xa9ab744b94e19abd2a0ee45c60554830c3dc4fe6",
+      "0xb93ea4b2355aef49db9cc366b900c58a4fafcb11",
+      "0xba6638b9e38614d8c4b627bebd2449a3f5437d84",
+      "0xcf314d504c5fcc04fc85fc567878c36c16b16b68",
+      "0xd09f0189edb2e4a2e7ccc9f6a4882e0b29ae4790",
+      "0xd56c4731f56029e71c2e7a9fb44871e56104f214",
+      "0xdcace5df2d30673ca668e72c5075b131f3e40834",
+      "0xdeacde6ec27fd0cd972c1232c4f0d4171dda2357",
+      "0xe3143a87365d680d1eb19379f00c9ed0f416ec5d",
+      "0xe40178da1e27360e3ff4470cf3b29cd52a6f6422",
+      "0xe99a6df647c7a6198b89ad32b609830f0ed3c6d5",
+      "0xfa475d3e676c4a87e410f536b1231fcd220b0261",
+      "0xffe558d73845e6f684c7a4ed20a91cd71c06eb6d",
+      "0xfff5b69c512d539e3e9740480bd2925da9217df0"
+    ],
+    "updated": "2026-12-20",
+    "source": "blockscout"
+  },
+  "celo:0xee7be00cd5454b9bea56d864d82076b8b5de5ca1": {
+    "txs": 18,
+    "wallets": [
+      "0x19498d74b038d142eee178bba815d82fa43c5018",
+      "0x24bd865053b0dd89bf772833d51c5832eb0df6fc",
+      "0x432c8c8aa0611456a4255060848a4bb327f47c3c",
+      "0x43e9e08bdf25fd42ada8c40b348f1ebcd7a7b1dd",
+      "0x5118e464a4944f53a4a3516c4c074ca9c24dcd51",
+      "0x9c19ad6c58e243347664480a5598483d97f88b8d",
+      "0xdeacde6ec27fd0cd972c1232c4f0d4171dda2357"
+    ],
+    "updated": "2026-12-20",
+    "source": "blockscout"
+  },
+  "celo:0x8650e6c477f8ae3933dc6d61d85e65c90cf71828": {
+    "txs": 394,
+    "wallets": [
+      "0x03e2ed5b5172a9e0a8cf5ba0252aa0508e27c9dc",
+      "0x0a2dc3204e8f3b6b2a72bb97303ae8c879e287bc",
+      "0x1516bdd177fb79fa4133620d6728c01000de53f9",
+      "0x19498d74b038d142eee178bba815d82fa43c5018",
+      "0x213e8e112e4edffe08c548fef05f8c31831976b5",
+      "0x28e57c69d81581c2dad482215f563ef7ed18ee3b",
+      "0x39b3d022d5e3c2af5b590a50043d6a16fa298271",
+      "0x3ac95343494979d0c92195d387d278dcb3d6d595",
+      "0x3db2d6592c4d7a3d53b58ae9821cbabba490475d",
+      "0x432c8c8aa0611456a4255060848a4bb327f47c3c",
+      "0x43e9e08bdf25fd42ada8c40b348f1ebcd7a7b1dd",
+      "0x4497a5fbbc34dd4d20c8360972ba0050454e19f7",
+      "0x4547ed24f8891365546570e3f000da65048a53d1",
+      "0x46857931a6cf5bf1fa4a153d539a954ecd134327",
+      "0x47825de02131f9d1b11718fd040a6fa4b28c5fec",
+      "0x4cb6871e62845f82b0d42f9cfbdcf7dd8a8b8602",
+      "0x5118e464a4944f53a4a3516c4c074ca9c24dcd51",
+      "0x587b3412a5a4332a408d5761e72fd51fb873e6cd",
+      "0x6c7a0824ded9921c74a0959e6ac1e36ab92cf008",
+      "0x6c98ab949be4cde57db7a5286f27959df1ed3937",
+      "0x81a31833874d3855c2712e3e8fc82700cbab9d2e",
+      "0x97ce1aaecd6e434c71b540dd089eecf735cb2fe0",
+      "0x99535732093cfd6012bcdef9f9041da8e8dd5567",
+      "0x995ac10d5b6778b90ef060b7ab585d854c1ed914",
+      "0x9c0ec73e5a4542e8ae021156b6cedf7d01df70c2",
+      "0x9c19ad6c58e243347664480a5598483d97f88b8d",
+      "0xa9ab744b94e19abd2a0ee45c60554830c3dc4fe6",
+      "0xb93ea4b2355aef49db9cc366b900c58a4fafcb11",
+      "0xba6638b9e38614d8c4b627bebd2449a3f5437d84",
+      "0xcf314d504c5fcc04fc85fc567878c36c16b16b68",
+      "0xd09f0189edb2e4a2e7ccc9f6a4882e0b29ae4790",
+      "0xd56c4731f56029e71c2e7a9fb44871e56104f214",
+      "0xdcace5df2d30673ca668e72c5075b131f3e40834",
+      "0xdeacde6ec27fd0cd972c1232c4f0d4171dda2357",
+      "0xe3143a87365d680d1eb19379f00c9ed0f416ec5d",
+      "0xe40178da1e27360e3ff4470cf3b29cd52a6f6422",
+      "0xe99a6df647c7a6198b89ad32b609830f0ed3c6d5",
+      "0xfa475d3e676c4a87e410f536b1231fcd220b0261",
+      "0xffe558d73845e6f684c7a4ed20a91cd71c06eb6d"
+    ],
+    "updated": "2026-12-20",
+    "source": "blockscout"
+  },
+  "celo:0xa0fcd85a25ecb71ca1ea9d63da058c832c27c62e": {
+    "txs": 1,
+    "wallets": [
+      "0xdeacde6ec27fd0cd972c1232c4f0d4171dda2357"
+    ],
+    "updated": "2026-12-20",
+    "source": "blockscout"
+  },
+  "celo:0xe65fc5cacaf9a5aebbc0e151dee08a53f24a05c5": {
+    "txs": 6,
+    "wallets": [
+      "0x995ac10d5b6778b90ef060b7ab585d854c1ed914",
+      "0xdeacde6ec27fd0cd972c1232c4f0d4171dda2357"
+    ],
+    "updated": "2026-12-20",
+    "source": "blockscout"
+  },
+  "celo:0x27fed876dbc44bf4d4ec7d1ccffe1b60fa09ff4f": {
+    "txs": 6,
+    "wallets": [
+      "0x995ac10d5b6778b90ef060b7ab585d854c1ed914",
+      "0xdeacde6ec27fd0cd972c1232c4f0d4171dda2357"
+    ],
+    "updated": "2026-12-20",
+    "source": "blockscout"
+  },
+  "celo:0x9213cbe6c3aff7c1422038d91ecb2362e6907e83": {
+    "txs": 63,
+    "wallets": [
+      "0x03e2ed5b5172a9e0a8cf5ba0252aa0508e27c9dc",
+      "0x0535dce587c48a297b524a44b73bd221e7adb937",
+      "0x19498d74b038d142eee178bba815d82fa43c5018",
+      "0x213e8e112e4edffe08c548fef05f8c31831976b5",
+      "0x28e57c69d81581c2dad482215f563ef7ed18ee3b",
+      "0x3ac95343494979d0c92195d387d278dcb3d6d595",
+      "0x3db2d6592c4d7a3d53b58ae9821cbabba490475d",
+      "0x432c8c8aa0611456a4255060848a4bb327f47c3c",
+      "0x43e9e08bdf25fd42ada8c40b348f1ebcd7a7b1dd",
+      "0x4497a5fbbc34dd4d20c8360972ba0050454e19f7",
+      "0x4547ed24f8891365546570e3f000da65048a53d1",
+      "0x46857931a6cf5bf1fa4a153d539a954ecd134327",
+      "0x5118e464a4944f53a4a3516c4c074ca9c24dcd51",
+      "0x6c7a0824ded9921c74a0959e6ac1e36ab92cf008",
+      "0x81a31833874d3855c2712e3e8fc82700cbab9d2e",
+      "0x995ac10d5b6778b90ef060b7ab585d854c1ed914",
+      "0xba6638b9e38614d8c4b627bebd2449a3f5437d84",
+      "0xd09f0189edb2e4a2e7ccc9f6a4882e0b29ae4790",
+      "0xd270d865e4d02efa8a7d0cab89abb61c7f4c896f",
+      "0xdcace5df2d30673ca668e72c5075b131f3e40834",
+      "0xdeacde6ec27fd0cd972c1232c4f0d4171dda2357",
+      "0xe40178da1e27360e3ff4470cf3b29cd52a6f6422",
+      "0xfa475d3e676c4a87e410f536b1231fcd220b0261",
+      "0xffe558d73845e6f684c7a4ed20a91cd71c06eb6d"
+    ],
+    "updated": "2026-12-20",
+    "source": "blockscout"
+  },
+  "stacks:sp1v72500c63kn9e348qdk9x879masstn0j3kbq5n.b2s-token-v4": {
+    "txs": 145,
+    "wallets": [
+      "SP10YTDY0ZXM3PV7E5N53MHY73M2D5BDSGZB2EQ28",
+      "SP11580PJR72E7S911NQGV6D2A0QTJY39WP3YPKV6",
+      "SP14CERXGVN0GTMA97H033EYWAXTP4ESMGBC0617S",
+      "SP19CVMEPFDCMAM3TV802F74KBMGS68K5H8KAMW7B",
+      "SP1M2NQ5V86PH74BBKWAT176CFX72N8VDAKEM46WS",
+      "SP1MXZ3F692RSN80ED3R01CA3GG5ER3NN1JRGSMNM",
+      "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N",
+      "SP1XWT14X1Z2AGQ7QVB0M84QHHR6AA707GBKZWA6R",
+      "SP1YHTNYN57G0CEF73V57KTC93GYYBZ3BJM0SQHAV",
+      "SP22W6FYWWEMCT2KXRHW1R0Z007WAZVPMW7NJ61HV",
+      "SP233SZX5K9X1G7VWYMDKXXWKCZKKN6W3YRTMR5Q7",
+      "SP29H2S9P01ZSMCT90NMTVPA0KMRMREV349WS1962",
+      "SP2EFEW5QRW6E5Y1D1W20FNKN2BG3PE3AC0R068QS",
+      "SP2P3A02A0ZY972EWGR2M2AZ89F4N2EDK8XR2FDS2",
+      "SP2SVQ8MP444JYK8T00BMQJJ2RFCFAQ8073XY4SX8",
+      "SP2T8CWQQ5GXEY75ACNEDEK438B1NK6G2K4CX61NE",
+      "SP2ZYXPVHXYZPGSQW67VR2AH7AXXHP80BS3RKYQG",
+      "SP318D7QVMVGEZKFC948GYHSHT6YQD3FMCCN4E6DP",
+      "SP3283JMK3QC298YWR72SK6HV84DMA7JVWFFMNV1H",
+      "SP33TMM8MZ4MZBAV6BKE3N9N4708WHZBCVGHZ78V9",
+      "SP36CEYR9NZ0JZQX69XK3YVFSZNGEYC82RPPDE1WP",
+      "SP3E5CGVB9V2PRX9B4JNTD3TGEVNKK2041Q53N0ZF",
+      "SP6GZBDDJMAYPAS41VY8G7HKDK4K41DY6CS3EDW4",
+      "SPWM9CVKGZD19GRX08DEQC9MERM0CQM5BQ892C9"
+    ],
+    "updated": "2026-12-20",
+    "source": "hiro"
+  },
+  "stacks:sp1v72500c63kn9e348qdk9x879masstn0j3kbq5n.b2s-staking-vault-v2": {
+    "txs": 91,
+    "wallets": [
+      "SP10YTDY0ZXM3PV7E5N53MHY73M2D5BDSGZB2EQ28",
+      "SP11580PJR72E7S911NQGV6D2A0QTJY39WP3YPKV6",
+      "SP14CERXGVN0GTMA97H033EYWAXTP4ESMGBC0617S",
+      "SP19CVMEPFDCMAM3TV802F74KBMGS68K5H8KAMW7B",
+      "SP1M2NQ5V86PH74BBKWAT176CFX72N8VDAKEM46WS",
+      "SP1MXZ3F692RSN80ED3R01CA3GG5ER3NN1JRGSMNM",
+      "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N",
+      "SP1XWT14X1Z2AGQ7QVB0M84QHHR6AA707GBKZWA6R",
+      "SP1YHTNYN57G0CEF73V57KTC93GYYBZ3BJM0SQHAV",
+      "SP22W6FYWWEMCT2KXRHW1R0Z007WAZVPMW7NJ61HV",
+      "SP233SZX5K9X1G7VWYMDKXXWKCZKKN6W3YRTMR5Q7",
+      "SP29H2S9P01ZSMCT90NMTVPA0KMRMREV349WS1962",
+      "SP2EFEW5QRW6E5Y1D1W20FNKN2BG3PE3AC0R068QS",
+      "SP2P3A02A0ZY972EWGR2M2AZ89F4N2EDK8XR2FDS2",
+      "SP2SVQ8MP444JYK8T00BMQJJ2RFCFAQ8073XY4SX8",
+      "SP2T8CWQQ5GXEY75ACNEDEK438B1NK6G2K4CX61NE",
+      "SP2ZYXPVHXYZPGSQW67VR2AH7AXXHP80BS3RKYQG",
+      "SP318D7QVMVGEZKFC948GYHSHT6YQD3FMCCN4E6DP",
+      "SP3283JMK3QC298YWR72SK6HV84DMA7JVWFFMNV1H",
+      "SP33TMM8MZ4MZBAV6BKE3N9N4708WHZBCVGHZ78V9",
+      "SP36CEYR9NZ0JZQX69XK3YVFSZNGEYC82RPPDE1WP",
+      "SP3E5CGVB9V2PRX9B4JNTD3TGEVNKK2041Q53N0ZF",
+      "SP6GZBDDJMAYPAS41VY8G7HKDK4K41DY6CS3EDW4",
+      "SPWM9CVKGZD19GRX08DEQC9MERM0CQM5BQ892C9"
+    ],
+    "updated": "2026-12-20",
+    "source": "hiro"
+  },
+  "stacks:sp1v72500c63kn9e348qdk9x879masstn0j3kbq5n.b2s-staking-vault-v3": {
+    "txs": 1,
+    "wallets": [
+      "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N"
+    ],
+    "updated": "2026-12-20",
+    "source": "hiro"
+  },
+  "stacks:sp1v72500c63kn9e348qdk9x879masstn0j3kbq5n.b2s-liquidity-pool-v6": {
+    "txs": 3,
+    "wallets": [
+      "SP14CERXGVN0GTMA97H033EYWAXTP4ESMGBC0617S",
+      "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N",
+      "SP33TMM8MZ4MZBAV6BKE3N9N4708WHZBCVGHZ78V9"
+    ],
+    "updated": "2026-12-20",
+    "source": "hiro"
+  },
+  "stacks:sp1v72500c63kn9e348qdk9x879masstn0j3kbq5n.b2s-governance": {
+    "txs": 1,
+    "wallets": [
+      "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N"
+    ],
+    "updated": "2026-12-20",
+    "source": "hiro"
+  },
+  "stacks:sp1v72500c63kn9e348qdk9x879masstn0j3kbq5n.b2s-prediction-market": {
+    "txs": 2,
+    "wallets": [
+      "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N"
+    ],
+    "updated": "2026-12-20",
+    "source": "hiro"
+  },
+  "stacks:sp1v72500c63kn9e348qdk9x879masstn0j3kbq5n.b2s-fee-router": {
+    "txs": 1,
+    "wallets": [
+      "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N"
+    ],
+    "updated": "2026-12-20",
+    "source": "hiro"
+  },
+  "stacks:sp1v72500c63kn9e348qdk9x879masstn0j3kbq5n.b2s-rewards-distributor": {
+    "txs": 1,
+    "wallets": [
+      "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N"
+    ],
+    "updated": "2026-12-20",
+    "source": "hiro"
+  },
+  "stacks:sp1v72500c63kn9e348qdk9x879masstn0j3kbq5n.b2s-airdrop": {
+    "txs": 1,
+    "wallets": [
+      "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N"
+    ],
+    "updated": "2026-12-20",
+    "source": "hiro"
+  },
+  "stacks:sp1v72500c63kn9e348qdk9x879masstn0j3kbq5n.b2s-marketplace": {
+    "txs": 0,
+    "wallets": [],
+    "updated": "2026-12-20",
+    "source": "hiro"
+  },
+  "stacks:sp1v72500c63kn9e348qdk9x879masstn0j3kbq5n.stacks-quest-v3": {
+    "txs": 8,
+    "wallets": [
+      "SP14CERXGVN0GTMA97H033EYWAXTP4ESMGBC0617S",
+      "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N",
+      "SP2ZYXPVHXYZPGSQW67VR2AH7AXXHP80BS3RKYQG",
+      "SP6GZBDDJMAYPAS41VY8G7HKDK4K41DY6CS3EDW4"
+    ],
+    "updated": "2026-12-20",
+    "source": "hiro"
+  },
+  "stacks:sp1v72500c63kn9e348qdk9x879masstn0j3kbq5n.stacks-quest-agent-v3": {
+    "txs": 90,
+    "wallets": [
+      "SP10YTDY0ZXM3PV7E5N53MHY73M2D5BDSGZB2EQ28",
+      "SP11580PJR72E7S911NQGV6D2A0QTJY39WP3YPKV6",
+      "SP14CERXGVN0GTMA97H033EYWAXTP4ESMGBC0617S",
+      "SP1M2NQ5V86PH74BBKWAT176CFX72N8VDAKEM46WS",
+      "SP1MXZ3F692RSN80ED3R01CA3GG5ER3NN1JRGSMNM",
+      "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N",
+      "SP1XWT14X1Z2AGQ7QVB0M84QHHR6AA707GBKZWA6R",
+      "SP1YHTNYN57G0CEF73V57KTC93GYYBZ3BJM0SQHAV",
+      "SP22W6FYWWEMCT2KXRHW1R0Z007WAZVPMW7NJ61HV",
+      "SP233SZX5K9X1G7VWYMDKXXWKCZKKN6W3YRTMR5Q7",
+      "SP29H2S9P01ZSMCT90NMTVPA0KMRMREV349WS1962",
+      "SP2EFEW5QRW6E5Y1D1W20FNKN2BG3PE3AC0R068QS",
+      "SP2P3A02A0ZY972EWGR2M2AZ89F4N2EDK8XR2FDS2",
+      "SP2SVQ8MP444JYK8T00BMQJJ2RFCFAQ8073XY4SX8",
+      "SP2T8CWQQ5GXEY75ACNEDEK438B1NK6G2K4CX61NE",
+      "SP2ZYXPVHXYZPGSQW67VR2AH7AXXHP80BS3RKYQG",
+      "SP318D7QVMVGEZKFC948GYHSHT6YQD3FMCCN4E6DP",
+      "SP3283JMK3QC298YWR72SK6HV84DMA7JVWFFMNV1H",
+      "SP33TMM8MZ4MZBAV6BKE3N9N4708WHZBCVGHZ78V9",
+      "SP36CEYR9NZ0JZQX69XK3YVFSZNGEYC82RPPDE1WP",
+      "SP6GZBDDJMAYPAS41VY8G7HKDK4K41DY6CS3EDW4",
+      "SPWM9CVKGZD19GRX08DEQC9MERM0CQM5BQ892C9"
+    ],
+    "updated": "2026-12-20",
+    "source": "hiro"
+  },
+  "stacks:sp1v72500c63kn9e348qdk9x879masstn0j3kbq5n.b2s-token-v5": {
+    "txs": 1,
+    "wallets": [
+      "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N"
+    ],
+    "updated": "2026-12-20",
+    "source": "hiro"
+  },
+  "celo:0x23b7ac7a7171322b1daf1c8887e47e0c0c181735": {
+    "txs": 1,
+    "wallets": [
+      "0xdeacde6ec27fd0cd972c1232c4f0d4171dda2357"
+    ],
+    "updated": "2026-12-20",
+    "source": "blockscout"
+  }
+}
