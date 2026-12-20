@@ -38,6 +38,10 @@ jobs:
           user_agent: "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
           accept_header: "application/rss+xml, application/xml;q=0.9, */*;q=0.8"
 
+      - name: Substack fallback via feed relay
+        if: steps.substack.outcome == 'failure'
+        run: node scripts/substack-fallback.mjs
+
       - name: YouTube videos
         id: youtube
         continue-on-error: true
