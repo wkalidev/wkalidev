@@ -100,6 +100,14 @@
   <img src="./cards-content.svg" alt="Content formats" width="100%" />
 </p>
 
+#### ✍️ Latest on [Substack](https://wkalidev.substack.com)
+<!-- SUBSTACK:START -->
+<!-- SUBSTACK:END -->
+
+#### ▶️ Latest on [YouTube](https://www.youtube.com/@wkalidev)
+<!-- YOUTUBE:START -->
+<!-- YOUTUBE:END -->
+
 <p align="center">
   <a href="https://www.youtube.com/@wkalidev"><img src="https://img.shields.io/badge/Watch_on_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch on YouTube" /></a>
   <a href="https://www.facebook.com/wkalidev"><img src="https://img.shields.io/badge/Follow_on_Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Follow on Facebook" /></a>

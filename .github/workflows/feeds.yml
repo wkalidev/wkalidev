@@ -1,0 +1,54 @@
+name: Feeds
+
+on:
+  schedule:
+    - cron: "5 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: feeds
+  cancel-in-progress: false
+
+jobs:
+  feeds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Substack posts
+        uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # 1.9.8
+        with:
+          feed_list: https://wkalidev.substack.com/feed
+          comment_tag_name: SUBSTACK
+          max_post_count: 3
+          template: "$newline- [$title]($url) <sub>$date</sub>"
+          date_format: yyyy-mm-dd
+          skip_commit: true
+          enable_keepalive: false
+
+      - name: YouTube videos
+        uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # 1.9.8
+        with:
+          feed_list: https://www.youtube.com/feeds/videos.xml?channel_id=UCJWybtlgVFZEzipuASOEBuQ
+          comment_tag_name: YOUTUBE
+          max_post_count: 3
+          template: "$newline- [$title]($url) <sub>$date</sub>"
+          date_format: yyyy-mm-dd
+          skip_commit: true
+          enable_keepalive: false
+
+      - name: Commit if changed
+        run: |
+          git add README.md
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update content feeds"
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1
