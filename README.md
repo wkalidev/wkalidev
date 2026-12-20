@@ -102,6 +102,7 @@
 
 #### ✍️ Latest on [Substack](https://wkalidev.substack.com)
 <!-- SUBSTACK:START -->
+- [3 scams hitting phones in Europe right now (and how to shut them down)](https://wkalidev.substack.com/p/3-scams-hitting-phones-in-europe) <sub>2026-11-22</sub>
 <!-- SUBSTACK:END -->
 
 #### ▶️ Latest on [YouTube](https://www.youtube.com/@wkalidev)
