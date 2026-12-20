@@ -110,6 +110,27 @@
 
 <br/>
 
+<!-- ============ GITHUB STATS ============ -->
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="32" alt="" /> GitHub stats
+
+<p align="center">
+  <img src="./metrics/general.svg" alt="GitHub stats" width="49%" />
+  <img src="./metrics/isocalendar.svg" alt="Contribution calendar, full year" width="49%" />
+</p>
+<p align="center">
+  <img src="./metrics/streak.svg" alt="Contribution streak" width="49%" />
+  <img src="./metrics/languages.svg" alt="Most used languages" width="49%" />
+</p>
+<p align="center">
+  <img src="./metrics/activity.svg" alt="Contribution activity, last 30 days" width="98%" />
+</p>
+<p align="center">
+  <img src="./metrics/habits.svg" alt="Coding habits" width="49%" />
+  <img src="./metrics/achievements.svg" alt="Achievements" width="49%" />
+</p>
+
+<br/>
+
 <!-- ============ 3D CONTRIBUTIONS ============ -->
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Chart%20Increasing.png" width="32" alt="" /> Contributions in 3D
 
