@@ -179,7 +179,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Talent.app-1%2C400%2B_contributions_tracked-00E5FF?style=for-the-badge&labelColor=0d1117" alt="Talent.app" />
+  <a href="https://talent.app/u/zcodebase"><img src="https://img.shields.io/badge/Talent.app-Profile-00E5FF?style=for-the-badge&labelColor=0d1117" alt="Talent.app profile" /></a>
   <img src="https://img.shields.io/badge/GitHub-Developer_Program_Member-C6F432?style=for-the-badge&logo=github&logoColor=0d1117&labelColor=C6F432" alt="GitHub Developer Program Member" />
 </p>
 
