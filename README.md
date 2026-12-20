@@ -1,26 +1,23 @@
 <!-- ============ HEADER ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:7B2FF7,100:FF2E97&height=200&section=header&text=zcodebase&fontSize=64&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=wkalidev%20%C2%B7%20Web3%20builder&descSize=20&descAlignY=58" alt="zcodebase" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:7B2FF7,100:FF2E97&height=200&section=header&text=wkalidev&fontSize=64&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=zcodebase&descSize=18&descAlignY=58" alt="wkalidev · zcodebase" width="100%" />
+</p>
+
+<p align="center"><b>Smart contracts → frontend → deploy</b></p>
+
+<p align="center">
+  <a href="https://wkalidev.com"><img src="https://img.shields.io/badge/Hire_me_·_audits_from_€350-c6f135?style=for-the-badge&labelColor=c6f135" alt="Hire me · audits from €350" /></a>
 </p>
 
 <p align="center">
-  <a href="https://wkalidev.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=00E5FF&center=true&vCenter=true&width=640&lines=7+dApps+live+on+Celo%2C+Base+%26+Stacks;ERC-8004+AI+agents+%C2%B7+MCP+servers;Smart+contracts+%E2%86%92+frontend+%E2%86%92+deploy;Available+for+freelance+%26+remote+roles" alt="Typing tagline" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://about.wkalidev.com/media-kit"><img src="https://img.shields.io/badge/Hire_me_·_Audits_from_€350-C6F432?style=for-the-badge&logo=securityscorecard&logoColor=0d1117&labelColor=C6F432" alt="Hire me · Smart contract audits" /></a>
-  <a href="https://wkalidev.com"><img src="https://img.shields.io/badge/wkalidev.com-FF2E97?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <a href="https://x.com/willycodexwar"><img src="https://img.shields.io/badge/@willycodexwar-0d1117?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://farcaster.xyz/willywarrior"><img src="https://img.shields.io/badge/willywarrior-855DCD?style=for-the-badge&logo=farcaster&logoColor=white" alt="Farcaster" /></a>
-  <a href="https://talent.app/u/zcodebase"><img src="https://img.shields.io/badge/Talent-zcodebase-00E5FF?style=for-the-badge&labelColor=0d1117" alt="Talent" /></a>
-  <br/>
-  <a href="https://www.youtube.com/@wkalidev"><img src="https://img.shields.io/badge/YouTube-@wkalidev-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="https://www.facebook.com/wkalidev"><img src="https://img.shields.io/badge/Facebook-wkalidev-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
-  <a href="https://www.instagram.com/wkalidev"><img src="https://img.shields.io/badge/Instagram-@wkalidev-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://www.tiktok.com/@wkalidev"><img src="https://img.shields.io/badge/TikTok-@wkalidev-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
-  <a href="https://t.me/wkalidev"><img src="https://img.shields.io/badge/Telegram-@wkalidev-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://wkalidev.com"><img src="https://img.shields.io/badge/wkalidev.com-0d1117?style=for-the-badge&logo=googlechrome&logoColor=c6f135" alt="Website" /></a>
+  <a href="https://x.com/willycodexwar"><img src="https://img.shields.io/badge/X_@willycodexwar-0d1117?style=for-the-badge&logo=x&logoColor=c6f135" alt="X @willycodexwar" /></a>
+  <a href="https://www.youtube.com/@wkalidev"><img src="https://img.shields.io/badge/YouTube-0d1117?style=for-the-badge&logo=youtube&logoColor=c6f135" alt="YouTube @wkalidev" /></a>
+  <a href="https://www.tiktok.com/@wkalidev"><img src="https://img.shields.io/badge/TikTok-0d1117?style=for-the-badge&logo=tiktok&logoColor=c6f135" alt="TikTok @wkalidev" /></a>
+  <a href="https://www.instagram.com/wkalidev"><img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=c6f135" alt="Instagram @wkalidev" /></a>
+  <a href="https://www.facebook.com/wkalidev"><img src="https://img.shields.io/badge/Facebook-0d1117?style=for-the-badge&logo=facebook&logoColor=c6f135" alt="Facebook wkalidev" /></a>
+  <a href="https://t.me/wkalidev"><img src="https://img.shields.io/badge/Telegram-0d1117?style=for-the-badge&logo=telegram&logoColor=c6f135" alt="Telegram t.me/wkalidev" /></a>
+  <a href="https://bsky.app/profile/wkalidev.com"><img src="https://img.shields.io/badge/Bluesky_@wkalidev.com-0d1117?style=for-the-badge&logo=bluesky&logoColor=c6f135" alt="Bluesky @wkalidev.com" /></a>
 </p>
 
 <br/>
