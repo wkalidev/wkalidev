@@ -22,6 +22,8 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Substack posts
+        id: substack
+        continue-on-error: true
         uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # 1.9.8
         with:
           feed_list: https://wkalidev.substack.com/feed
@@ -31,8 +33,14 @@ jobs:
           date_format: yyyy-mm-dd
           skip_commit: true
           enable_keepalive: false
+          retry_count: 3
+          retry_wait_time: 10
+          user_agent: "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+          accept_header: "application/rss+xml, application/xml;q=0.9, */*;q=0.8"
 
       - name: YouTube videos
+        id: youtube
+        continue-on-error: true
         uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # 1.9.8
         with:
           feed_list: https://www.youtube.com/feeds/videos.xml?channel_id=UCJWybtlgVFZEzipuASOEBuQ
@@ -42,6 +50,10 @@ jobs:
           date_format: yyyy-mm-dd
           skip_commit: true
           enable_keepalive: false
+          retry_count: 3
+          retry_wait_time: 10
+          user_agent: "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+          accept_header: "application/rss+xml, application/xml;q=0.9, */*;q=0.8"
 
       - name: Commit if changed
         run: |
