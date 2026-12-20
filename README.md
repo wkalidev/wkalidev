@@ -33,20 +33,39 @@
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="32" alt="" /> Live projects
 
 <p align="center">
+  <!-- ONCHAIN:total:START --><!-- ONCHAIN:total:END -->
+</p>
+
+<p align="center">
   <a href="https://celobank-agent.vercel.app"><img src="./project-celobank-agent.svg" alt="CeloBank Agent" width="49%" /></a>
   <a href="https://trivia-quest-eight.vercel.app"><img src="./project-triviaq.svg" alt="TriviaQ" width="49%" /></a>
+</p>
+<p align="center">
+  <!-- ONCHAIN:celobank-agent:START --><!-- ONCHAIN:celobank-agent:END --><br/>
+  <!-- ONCHAIN:triviaq:START --><!-- ONCHAIN:triviaq:END -->
 </p>
 <p align="center">
   <a href="https://celosave-two.vercel.app"><img src="./project-celosave.svg" alt="CeloSave" width="49%" /></a>
   <a href="https://volvic.wkalidev.com"><img src="./project-volvic.svg" alt="Volvic" width="49%" /></a>
 </p>
 <p align="center">
+  <!-- ONCHAIN:celosave:START --><!-- ONCHAIN:celosave:END --><br/>
+  <!-- ONCHAIN:volvic:START --><!-- ONCHAIN:volvic:END -->
+</p>
+<p align="center">
   <a href="https://base2stacks-tracker.vercel.app"><img src="./project-base2stacks.svg" alt="Base2Stacks" width="49%" /></a>
   <a href="https://stacks-quest-ten.vercel.app"><img src="./project-stacks-quest.svg" alt="Stacks Quest" width="49%" /></a>
 </p>
 <p align="center">
+  <!-- ONCHAIN:base2stacks:START --><!-- ONCHAIN:base2stacks:END --><br/>
+  <!-- ONCHAIN:stacks-quest:START --><!-- ONCHAIN:stacks-quest:END -->
+</p>
+<p align="center">
   <a href="https://dailydrop-five.vercel.app"><img src="./project-dailydrop.svg" alt="DailyDrop" width="49%" /></a>
   <a href="https://chainwarden.vercel.app"><img src="./project-chainwarden.svg" alt="ChainWarden" width="49%" /></a>
+</p>
+<p align="center">
+  <!-- ONCHAIN:dailydrop:START --><!-- ONCHAIN:dailydrop:END -->
 </p>
 <p align="center">
   <a href="https://multichain-mcp.vercel.app"><img src="./project-multichain-mcp.svg" alt="Multichain MCP" width="49%" /></a>

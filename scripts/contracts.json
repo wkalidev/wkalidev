@@ -1,0 +1,69 @@
+{
+  "celobank-agent": {
+    "name": "CeloBank Agent",
+    "contracts": [
+      { "chain": "celo", "label": "CeloBankAgent", "address": "0x4ebef67f7a20485ccc9e66ee58fcc99f23e93de1" },
+      { "chain": "celo", "label": "TokenFactory", "address": "0x597f121c014b99a15c7c4e08928f0fe1ec3adc2e" }
+    ]
+  },
+  "triviaq": {
+    "name": "TriviaQ",
+    "contracts": [
+      { "chain": "celo", "label": "TriviaQuest v3", "address": "0xffe22d3d1b63866ac9da8ac92fdb9ceddeadb0bb" },
+      { "chain": "celo", "label": "TriviaDuel", "address": "0xee7be00cd5454b9bea56d864d82076b8b5de5ca1" },
+      { "chain": "celo", "label": "DailyCheckIn v2", "address": "0x8650e6c477f8ae3933dc6d61d85e65c90cf71828" },
+      { "chain": "celo", "label": "Referral v2", "address": "0xa0fcd85a25ecb71ca1ea9d63da058c832c27c62e" },
+      { "chain": "celo", "label": "TRIVQ v2", "address": "0xe65fc5cacaf9a5aebbc0e151dee08a53f24a05c5" },
+      { "chain": "base", "label": "TriviaQuest", "address": "0x1e2c209412ec30915ccf922654f0593faf61fcfb" },
+      { "chain": "base", "label": "DailyCheckIn", "address": "0x0f19851d5cd905d110c000a7d26d74a2f21f8ff9" },
+      { "chain": "base", "label": "Referral", "address": "0x4fb5285263354e1e75f044c65166ab22c3840074" },
+      { "chain": "base", "label": "TRIVQ", "address": "0x8ecc1dc70f3bc5be941b61b42707eb7dbddb54c3" }
+    ]
+  },
+  "celosave": {
+    "name": "CeloSave",
+    "contracts": [
+      { "chain": "celo", "label": "AutoDepositRouter", "address": "0x27FEd876Dbc44BF4D4EC7D1ccfFE1b60FA09fF4f" },
+      { "chain": "celo", "label": "Registry", "address": "0x9213CBE6c3aFf7c1422038d91ECb2362E6907e83" }
+    ]
+  },
+  "volvic": {
+    "name": "Volvic",
+    "contracts": [
+      { "chain": "base", "label": "AaveDepositRouter", "address": "0xE448378Dcace71f9b77816A25310810014986E93" }
+    ]
+  },
+  "base2stacks": {
+    "name": "Base2Stacks",
+    "contracts": [
+      { "chain": "stacks", "label": "b2s-token-v4", "address": "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N.b2s-token-v4" },
+      { "chain": "stacks", "label": "staking-vault-v2", "address": "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N.b2s-staking-vault-v2" },
+      { "chain": "stacks", "label": "staking-vault-v3", "address": "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N.b2s-staking-vault-v3" },
+      { "chain": "stacks", "label": "liquidity-pool-v6", "address": "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N.b2s-liquidity-pool-v6" },
+      { "chain": "stacks", "label": "governance", "address": "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N.b2s-governance" },
+      { "chain": "stacks", "label": "prediction-market", "address": "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N.b2s-prediction-market" },
+      { "chain": "stacks", "label": "fee-router", "address": "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N.b2s-fee-router" },
+      { "chain": "stacks", "label": "rewards-distributor", "address": "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N.b2s-rewards-distributor" },
+      { "chain": "stacks", "label": "airdrop", "address": "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N.b2s-airdrop" },
+      { "chain": "stacks", "label": "marketplace", "address": "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N.b2s-marketplace" }
+    ]
+  },
+  "stacks-quest": {
+    "name": "Stacks Quest",
+    "contracts": [
+      { "chain": "stacks", "label": "stacks-quest-v3", "address": "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N.stacks-quest-v3" },
+      { "chain": "stacks", "label": "stacks-quest-agent-v3", "address": "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N.stacks-quest-agent-v3" },
+      { "chain": "stacks", "label": "b2s-token-v5", "address": "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N.b2s-token-v5" },
+      { "chain": "base", "label": "QuestGame", "address": "0xE355F73B188713f60F42552d942383303EDE313f" },
+      { "chain": "celo", "label": "QuestGame", "address": "0x23B7ac7a7171322B1DAF1c8887e47e0C0c181735" }
+    ]
+  },
+  "dailydrop": {
+    "name": "DailyDrop",
+    "contracts": [
+      { "chain": "base", "label": "DailyDrop", "address": "0x974fB504172f2aABbecc698Ebf137202a5E4e495" },
+      { "chain": "celo", "label": "DailyDrop", "address": "0xd8Cc2a639a8D4e7A75a5B41C28606712e4fDf70b" },
+      { "chain": "celo", "label": "DailyDropShield", "address": "0x24eFf9bdE979D6dccC869178F353D663bC8A6983" }
+    ]
+  }
+}
