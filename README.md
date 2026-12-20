@@ -198,10 +198,8 @@
 <br/>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/7-dApps-FF2E97?style=flat-square&labelColor=0d1117" alt="7 dApps" />
-  <img src="https://img.shields.io/badge/5-SDKs-7B2FF7?style=flat-square&labelColor=0d1117" alt="5 SDKs" />
-  <img src="https://img.shields.io/badge/3-chains-00E5FF?style=flat-square&labelColor=0d1117" alt="3 chains" />
-  <img src="https://img.shields.io/badge/1-builder-35D07F?style=flat-square&labelColor=0d1117" alt="1 builder" />
+  <img src="https://komarev.com/ghpvc/?username=wkalidev&style=flat-square&color=c6f135&label=profile+views" alt="Profile views" />
+  <a href="https://github.com/wkalidev?tab=followers"><img src="https://img.shields.io/github/followers/wkalidev?style=flat-square&color=c6f135&labelColor=0d1117&logo=github&logoColor=white&label=followers" alt="GitHub followers" /></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2E97,50:7B2FF7,100:00E5FF&height=110&section=footer" alt="" width="100%" />
