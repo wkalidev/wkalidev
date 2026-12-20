@@ -125,8 +125,9 @@ jobs:
         run: |
           mkdir -p metrics
           for f in general isocalendar languages habits achievements; do
-            src="/metrics_renders/$f.svg"
-            if [ -s "$src" ]; then cp "$src" "metrics/$f.svg"; echo "updated $f.svg";
+            src=""
+            for d in /metrics_renders "$GITHUB_WORKSPACE/metrics_renders"; do [ -s "$d/$f.svg" ] && src="$d/$f.svg" && break; done
+            if [ -n "$src" ]; then cp "$src" "metrics/$f.svg"; echo "updated $f.svg";
             else echo "::warning::$f.svg not rendered, keeping previous file"; fi
           done
 
@@ -140,9 +141,12 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: node scripts/activity.mjs
 
+      - name: Rebuild stats section
+        run: node scripts/stats-section.mjs
+
       - name: Commit if changed
         run: |
-          git add metrics
+          git add metrics README.md
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
