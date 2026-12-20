@@ -135,6 +135,14 @@
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Chart%20Increasing.png" width="32" alt="" /> Contributions in 3D
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wkalidev/wkalidev/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wkalidev/wkalidev/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/wkalidev/wkalidev/output/github-snake-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
   <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%" />
 </p>
 

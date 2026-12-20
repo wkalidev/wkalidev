@@ -1,0 +1,43 @@
+name: Snake
+
+on:
+  schedule:
+    - cron: "40 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: snake
+  cancel-in-progress: false
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg?color_snake=#5a7a00&color_dots=#ebedf0,#e4f7a6,#c6f135,#8fb31a,#5a7a00
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#c6f135&color_dots=#161b22,#2d3a0b,#5a7a00,#8fb31a,#c6f135&color_background=#0d1117
+
+      - name: Push to output branch if changed
+        env:
+          REPO: ${{ github.repository }}
+          TOKEN: ${{ github.token }}
+        run: |
+          git init -q out && cd out
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${TOKEN}@github.com/${REPO}.git"
+          if git fetch -q --depth 1 origin output; then git checkout -q -b output FETCH_HEAD; else git checkout -q --orphan output; fi
+          cp ../dist/github-snake.svg ../dist/github-snake-dark.svg .
+          git add github-snake.svg github-snake-dark.svg
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -q -m "chore: update snake"
+          git push -q origin output
