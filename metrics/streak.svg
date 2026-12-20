@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="200" viewBox="0 0 480 200" role="img" aria-label="Current streak 0 days, longest 29 days">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="200" viewBox="0 0 480 200" role="img" aria-label="Current streak 1 days, longest 29 days">
 <style>.t{font:600 16px Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;fill:#ffffff}.n{font:700 34px 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;fill:#c6f135}.l{font:600 13px Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;fill:#ffffff}.s{font:400 10.5px 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;fill:#8b949e}</style>
 <rect x=".5" y=".5" width="479" height="199" rx="10" fill="#0d1117" stroke="#30363d"/>
 <text x="20" y="32" class="t">Contribution streak</text>
 <line x1="160" x2="160" y1="64" y2="152" stroke="#30363d"/><line x1="320" x2="320" y1="64" y2="152" stroke="#30363d"/>
-<text x="80" y="98" class="n" text-anchor="middle">2,926</text><text x="80" y="126" class="l" text-anchor="middle">Total contributions</text><text x="80" y="146" class="s" text-anchor="middle">since Jan 6, 2022</text>
-<text x="240" y="98" class="n" text-anchor="middle">0</text><text x="240" y="126" class="l" text-anchor="middle">Current streak</text><text x="240" y="146" class="s" text-anchor="middle">no active streak</text>
+<text x="80" y="98" class="n" text-anchor="middle">2,931</text><text x="80" y="126" class="l" text-anchor="middle">Total contributions</text><text x="80" y="146" class="s" text-anchor="middle">since Jan 6, 2022</text>
+<text x="240" y="98" class="n" text-anchor="middle">1</text><text x="240" y="126" class="l" text-anchor="middle">Current streak</text><text x="240" y="146" class="s" text-anchor="middle">Dec 20, 2026 – Dec 20, 2026</text>
 <text x="400" y="98" class="n" text-anchor="middle">29</text><text x="400" y="126" class="l" text-anchor="middle">Longest streak</text><text x="400" y="146" class="s" text-anchor="middle">Jun 7, 2026 – Jul 5, 2026</text>
 <text x="240" y="184" class="s" text-anchor="middle">days with ≥1 contribution · updated 2026-12-20</text>
 </svg>
