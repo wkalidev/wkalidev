@@ -126,9 +126,9 @@
 
 #### ▶️ Latest on [YouTube](https://www.youtube.com/@wkalidev)
 <!-- YOUTUBE:START -->
-- [Konami just leaked 2.24 million accounts &lpar;data back to 2003&rpar;](https://www.youtube.com/shorts/Wkf5QLxVGjQ) <sub>2026-12-20</sub>
-- [Your Windows PC can lock itself when you walk away](https://www.youtube.com/shorts/aB0-tEe4_30) <sub>2026-12-19</sub>
-- [MetLife just admitted hackers stole customer data &lpar;100M customers&rpar;](https://www.youtube.com/shorts/FzEXC9BbUFw) <sub>2026-12-19</sub><!-- YOUTUBE:END -->
+- [Your PC remembers every Wi-Fi password &lpar;Windows tip #5&rpar;](https://www.youtube.com/shorts/N_E-JRpkNgA) <sub>2026-12-21</sub>
+- [Your bank calls and sends a link? Hang up.](https://www.youtube.com/shorts/RxOevOFHNKA) <sub>2026-12-20</sub>
+- [Konami just leaked 2.24 million accounts &lpar;data back to 2003&rpar;](https://www.youtube.com/shorts/Wkf5QLxVGjQ) <sub>2026-12-20</sub><!-- YOUTUBE:END -->
 
 <p align="center">
   <a href="https://www.youtube.com/@wkalidev"><img src="https://img.shields.io/badge/Watch_on_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch on YouTube" /></a>
