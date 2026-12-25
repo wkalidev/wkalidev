@@ -126,9 +126,9 @@
 
 #### ▶️ Latest on [YouTube](https://www.youtube.com/@wkalidev)
 <!-- YOUTUBE:START -->
-- [Your PC is slow to start? Do this &lpar;Windows tip #6&rpar;](https://www.youtube.com/shorts/I1j--WwDAOE) <sub>2026-12-23</sub>
-- [Got a call or email about your watch? Check it first.](https://www.youtube.com/shorts/uAqGosGxtgY) <sub>2026-12-22</sub>
-- [A caller knows your blood test results? Hang up.](https://www.youtube.com/shorts/RsBI6ywZQ6c) <sub>2026-12-22</sub><!-- YOUTUBE:END -->
+- [17 million KFC app accounts may have leaked. Watch for fake refund texts](https://www.youtube.com/shorts/IzKYSrkX6dw) <sub>2026-12-25</sub>
+- [What a 10/10 security flaw score actually means #shorts](https://www.youtube.com/shorts/IydaAKffvNM) <sub>2026-12-24</sub>
+- [Coinbase users just got caught in someone else&#39;s hack](https://www.youtube.com/shorts/ErFpHuXqfQY) <sub>2026-12-24</sub><!-- YOUTUBE:END -->
 
 <p align="center">
   <a href="https://www.youtube.com/@wkalidev"><img src="https://img.shields.io/badge/Watch_on_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch on YouTube" /></a>
