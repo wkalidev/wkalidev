@@ -126,9 +126,9 @@
 
 #### ▶️ Latest on [YouTube](https://www.youtube.com/@wkalidev)
 <!-- YOUTUBE:START -->
-- [17 million KFC app accounts may have leaked. Watch for fake refund texts](https://www.youtube.com/shorts/IzKYSrkX6dw) <sub>2026-12-25</sub>
-- [What a 10/10 security flaw score actually means #shorts](https://www.youtube.com/shorts/IydaAKffvNM) <sub>2026-12-24</sub>
-- [Coinbase users just got caught in someone else&#39;s hack](https://www.youtube.com/shorts/ErFpHuXqfQY) <sub>2026-12-24</sub><!-- YOUTUBE:END -->
+- [Someone took $80M from Coinbase on Christmas morning 😳 #shorts](https://www.youtube.com/shorts/18uL4RdSKvs) <sub>2026-12-26</sub>
+- [Storage almost full on Windows 11? Do this](https://www.youtube.com/shorts/SsloQCDaEog) <sub>2026-12-25</sub>
+- [17 million KFC app accounts may have leaked. Watch for fake refund texts](https://www.youtube.com/shorts/IzKYSrkX6dw) <sub>2026-12-25</sub><!-- YOUTUBE:END -->
 
 <p align="center">
   <a href="https://www.youtube.com/@wkalidev"><img src="https://img.shields.io/badge/Watch_on_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch on YouTube" /></a>
