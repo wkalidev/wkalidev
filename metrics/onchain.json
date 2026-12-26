@@ -213,7 +213,7 @@
       "SP6GZBDDJMAYPAS41VY8G7HKDK4K41DY6CS3EDW4",
       "SPWM9CVKGZD19GRX08DEQC9MERM0CQM5BQ892C9"
     ],
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "source": "hiro"
   },
   "stacks:sp1v72500c63kn9e348qdk9x879masstn0j3kbq5n.b2s-staking-vault-v2": {
@@ -244,7 +244,7 @@
       "SP6GZBDDJMAYPAS41VY8G7HKDK4K41DY6CS3EDW4",
       "SPWM9CVKGZD19GRX08DEQC9MERM0CQM5BQ892C9"
     ],
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "source": "hiro"
   },
   "stacks:sp1v72500c63kn9e348qdk9x879masstn0j3kbq5n.b2s-staking-vault-v3": {
@@ -252,7 +252,7 @@
     "wallets": [
       "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N"
     ],
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "source": "hiro"
   },
   "stacks:sp1v72500c63kn9e348qdk9x879masstn0j3kbq5n.b2s-liquidity-pool-v6": {
@@ -262,7 +262,7 @@
       "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N",
       "SP33TMM8MZ4MZBAV6BKE3N9N4708WHZBCVGHZ78V9"
     ],
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "source": "hiro"
   },
   "stacks:sp1v72500c63kn9e348qdk9x879masstn0j3kbq5n.b2s-governance": {
@@ -270,7 +270,7 @@
     "wallets": [
       "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N"
     ],
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "source": "hiro"
   },
   "stacks:sp1v72500c63kn9e348qdk9x879masstn0j3kbq5n.b2s-prediction-market": {
@@ -278,7 +278,7 @@
     "wallets": [
       "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N"
     ],
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "source": "hiro"
   },
   "stacks:sp1v72500c63kn9e348qdk9x879masstn0j3kbq5n.b2s-fee-router": {
@@ -286,7 +286,7 @@
     "wallets": [
       "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N"
     ],
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "source": "hiro"
   },
   "stacks:sp1v72500c63kn9e348qdk9x879masstn0j3kbq5n.b2s-rewards-distributor": {
@@ -294,7 +294,7 @@
     "wallets": [
       "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N"
     ],
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "source": "hiro"
   },
   "stacks:sp1v72500c63kn9e348qdk9x879masstn0j3kbq5n.b2s-airdrop": {
@@ -302,13 +302,13 @@
     "wallets": [
       "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N"
     ],
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "source": "hiro"
   },
   "stacks:sp1v72500c63kn9e348qdk9x879masstn0j3kbq5n.b2s-marketplace": {
     "txs": 0,
     "wallets": [],
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "source": "hiro"
   },
   "stacks:sp1v72500c63kn9e348qdk9x879masstn0j3kbq5n.stacks-quest-v3": {
@@ -319,7 +319,7 @@
       "SP2ZYXPVHXYZPGSQW67VR2AH7AXXHP80BS3RKYQG",
       "SP6GZBDDJMAYPAS41VY8G7HKDK4K41DY6CS3EDW4"
     ],
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "source": "hiro"
   },
   "stacks:sp1v72500c63kn9e348qdk9x879masstn0j3kbq5n.stacks-quest-agent-v3": {
@@ -348,7 +348,7 @@
       "SP6GZBDDJMAYPAS41VY8G7HKDK4K41DY6CS3EDW4",
       "SPWM9CVKGZD19GRX08DEQC9MERM0CQM5BQ892C9"
     ],
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "source": "hiro"
   },
   "stacks:sp1v72500c63kn9e348qdk9x879masstn0j3kbq5n.b2s-token-v5": {
@@ -356,7 +356,7 @@
     "wallets": [
       "SP1V72500C63KN9E348QDK9X879MASSTN0J3KBQ5N"
     ],
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "source": "hiro"
   },
   "celo:0x23b7ac7a7171322b1daf1c8887e47e0c0c181735": {
