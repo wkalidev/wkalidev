@@ -126,9 +126,9 @@
 
 #### ▶️ Latest on [YouTube](https://www.youtube.com/@wkalidev)
 <!-- YOUTUBE:START -->
-- [Learn Hacking Legally: 3 Free Platforms to Start Tonight](https://www.youtube.com/shorts/xMfna0mgp0Q) <sub>2026-12-27</sub>
-- [Your PC keeps crashing? It kept a diary &lpar;Windows tip #7&rpar;](https://www.youtube.com/shorts/YiqqOCrb9fw) <sub>2026-12-27</sub>
-- [Someone took $80M from Coinbase on Christmas morning 😳 #shorts](https://www.youtube.com/shorts/18uL4RdSKvs) <sub>2026-12-26</sub><!-- YOUTUBE:END -->
+- [Vodafone hacked: bank details of UK customers exposed #shorts](https://www.youtube.com/shorts/wbi7u_Kb5z0) <sub>2026-12-29</sub>
+- [Laptop battery dies too fast? Check this first #shorts](https://www.youtube.com/shorts/YIwHHJhgVn4) <sub>2026-12-28</sub>
+- [Learn Hacking Legally: 3 Free Platforms to Start Tonight](https://www.youtube.com/shorts/xMfna0mgp0Q) <sub>2026-12-27</sub><!-- YOUTUBE:END -->
 
 <p align="center">
   <a href="https://www.youtube.com/@wkalidev"><img src="https://img.shields.io/badge/Watch_on_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch on YouTube" /></a>
