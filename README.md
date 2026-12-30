@@ -126,9 +126,9 @@
 
 #### ▶️ Latest on [YouTube](https://www.youtube.com/@wkalidev)
 <!-- YOUTUBE:START -->
-- [Vodafone hacked: bank details of UK customers exposed #shorts](https://www.youtube.com/shorts/wbi7u_Kb5z0) <sub>2026-12-29</sub>
-- [Laptop battery dies too fast? Check this first #shorts](https://www.youtube.com/shorts/YIwHHJhgVn4) <sub>2026-12-28</sub>
-- [Learn Hacking Legally: 3 Free Platforms to Start Tonight](https://www.youtube.com/shorts/xMfna0mgp0Q) <sub>2026-12-27</sub><!-- YOUTUBE:END -->
+- [Nexi hack: card data from 42,000 payments stolen #shorts](https://www.youtube.com/shorts/1K0Fmw_TKTo) <sub>2026-12-30</sub>
+- [PC buggy after an update? Undo it in 4 steps #shorts](https://www.youtube.com/shorts/gbMKcx_0tHo) <sub>2026-12-29</sub>
+- [Vodafone hacked: bank details of UK customers exposed #shorts](https://www.youtube.com/shorts/wbi7u_Kb5z0) <sub>2026-12-29</sub><!-- YOUTUBE:END -->
 
 <p align="center">
   <a href="https://www.youtube.com/@wkalidev"><img src="https://img.shields.io/badge/Watch_on_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch on YouTube" /></a>
